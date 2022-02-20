@@ -52,5 +52,3 @@ By using that database, calculations and processes were done by according to req
 - Java
 - Android studio
 - MySql
-
-## Project plan
