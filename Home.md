@@ -1,7 +1,7 @@
 ## About application
 
-1. [Application content](#Application-content)<br/>
-2. [Solution architecture](#Solution-architecture)<br/>
+1. [What is BabyCareGuide?](#What-is-BabyCareGuide?)
+2. [The solution architecture of the app](#The-solution-architecture-of-the-app)<br/>
 3. [Technology stack](#Technology-stack)<br/>
 4. [Project plan](#Project-plan)<br/>
 
