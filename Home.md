@@ -14,27 +14,33 @@ This application is extremely helpful to care about your baby, in order to keep 
 
 ## The solution architecture of the app
 
-BabyCareGuide can be used to,
+_BabyCareGuide can be used to,_
+
 * View details about the baby
 * Check the BMI value of the baby
 * View the vaccination schedule
 * Get notifications in vaccination days
 
 
-Features of the application
+_Features of the application_
 
 <p align="center"><img width=25% src="https://user-images.githubusercontent.com/97469588/154854020-f65b3f43-b470-4c5d-88e5-e1bc56c1e78f.jpg"></p>
 
-Name Panel
-By using the drop down menu in the name panel the user can select
+
+By using the buttons in the home activity of the application the users can navigate through the actions which are available in the system.
+	
+The details entered through the register form will be displayed in the Details section and the last updated values of height and weight also will be displayed there.
 
 
+_Flow of data through the system_
 
+When user enters details of baby using registration form, they go into a local database.
+By using that database, calculations and processes were done by according to required outputs.
 
+## Technology stack
 
+- Java
+- Android studio
+- MySql
 
-
-
-### Technology stack
-
-### Project plan
+## Project plan
