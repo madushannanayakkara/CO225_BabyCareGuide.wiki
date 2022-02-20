@@ -31,15 +31,15 @@ By using the buttons in the home activity of the application the users can navig
 	
 The details entered through the register form will be displayed in the Details section and the last updated values of height and weight also will be displayed there.
 
-Name Panel<br> By using the bottom sheet which will be prompt by using the name panel, the user can select the relevant babies’ name to use the app customized to that baby. Also, a user can register a new baby to the system or remove an account of a baby in the system.
+_**Name Panel**_<br> By using the bottom sheet which will be prompt by using the name panel, the user can select the relevant babies’ name to use the app customized to that baby. Also, a user can register a new baby to the system or remove an account of a baby in the system.
 
-Details <br> By using the details option the user can view the details of a baby who is already in the system and edit the account details.
+_**Details**_ <br> By using the details option the user can view the details of a baby who is already in the system and edit the account details.
 
-Vaccination<br> The vaccination option in the application will help the user to view the details about the standard vaccination process and also the user will get relevant notifications about the upcoming vaccination process.
+_**Vaccination**_<br> The vaccination option in the application will help the user to view the details about the standard vaccination process and also the user will get relevant notifications about the upcoming vaccination process.
 
-BMI<br> In the BMI option the user will be able calculate the BMI value of their child according to the current height and weight values entered. Also, the system will indicate the weight status category of the child according to the calculated BMI value.
+_**BMI**_<br> In the BMI option the user will be able calculate the BMI value of their child according to the current height and weight values entered. Also, the system will indicate the weight status category of the child according to the calculated BMI value.
 
-Settings<br> Setting section can be used to edit notification options in the application.
+_**Settings**_<br> Setting section can be used to edit notification options in the application.
 
 
 _Flow of data through the system_
