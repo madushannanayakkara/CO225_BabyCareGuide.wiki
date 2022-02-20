@@ -12,20 +12,20 @@
 
 ### What is BabyCareGuide?
 
-Keeping track about a baies' growth is a essential thing to do have a healthy grown baby and also, maintatinig the vaccination process according to a given standard schedule will help to imporve the immunation system of the baby. BabyCareGuide is application which is created to track and manage the development of babies from 0 to 5 Years. 
-This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress—and this app provides one of the best journaling options around.
+Keeping track about a babies' growth is a essential thing to do have a healthy grown baby and also, maintaining the vaccination process according to a given standard schedule will help to improve the immunity system of the baby. BabyCareGuide is application which is created to track and manage the development of babies from 0 to 5 Years. 
+This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress and this app provides a well managed vaccination schedule for your baby.
+      
+
+### The solution architecture of the app
+
+BabyCareGuide can be used to,
+* View details about the baby
+* Check the BMI value of the baby
+* View the vaccination schedule
+* Get notifications in vaccination days
 
 
-* Registered details about the baby
-* Vaccination schedule
-* BMI
-* Setting
 
-         
-
-
-
-### Solution architecture
 
 ### Technology stack
 
