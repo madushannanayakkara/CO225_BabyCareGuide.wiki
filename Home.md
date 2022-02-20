@@ -1,4 +1,4 @@
-# About application
+## About application
 
 This mobile application helps to track and manage the development of babies (0 to 5 Years).
 
@@ -11,10 +11,15 @@ This mobile application helps to track and manage the development of babies (0 t
 
 
 
-## Application content
+### Application content
 
-## Solution architecture
+Clear identification
 
-## Technology stack
+
+
+
+### Solution architecture
+
+### Technology stack
 
 ### Project plan
