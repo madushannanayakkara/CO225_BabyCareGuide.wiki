@@ -12,7 +12,7 @@ Keeping track about a babies' growth is a essential thing to do have a healthy g
 This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress and this app provides a well managed vaccination schedule for your baby.
       
 
-##The solution architecture of the app
+## The solution architecture of the app
 
 BabyCareGuide can be used to,
 * View details about the baby
@@ -25,8 +25,8 @@ Features of the application
 
 <p align="center"><img width=25% src="https://user-images.githubusercontent.com/97469588/154854020-f65b3f43-b470-4c5d-88e5-e1bc56c1e78f.jpg"></p>
 
-Title Panel
-By using the drop down menu in the title pannel
+Name Panel
+By using the drop down menu in the name panel the user can select
 
 
 
