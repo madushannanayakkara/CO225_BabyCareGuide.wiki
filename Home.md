@@ -12,8 +12,7 @@
 
 ### What is BabyCareGuide?
 
-             BabyCareGuide is application which is created to track and manage the development of babies from 0 to 5 Years. Here , the users(guardians) can register their baby/s with the details of the baby/s . Also
-
+Keeping track about a baies' growth is a essential thing to do have a healthy grown baby and also, maintatinig the vaccination process according to a given standard schedule will help to imporve the immunation system of the baby. BabyCareGuide is application which is created to track and manage the development of babies from 0 to 5 Years. 
 This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress—and this app provides one of the best journaling options around.
 
 
