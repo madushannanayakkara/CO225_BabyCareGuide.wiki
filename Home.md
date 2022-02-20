@@ -1,13 +1,9 @@
 ## About application
 
-
 1. [Application content](#Application-content)<br/>
 2. [Solution architecture](#Solution-architecture)<br/>
 3. [Technology stack](#Technology-stack)<br/>
 4. [Project plan](#Project-plan)<br/>
-
-
-
 
 
 ### What is BabyCareGuide?
@@ -23,6 +19,20 @@ BabyCareGuide can be used to,
 * Check the BMI value of the baby
 * View the vaccination schedule
 * Get notifications in vaccination days
+
+
+Features of the application
+
+<p align="center">
+  <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+</p>
+
+
+![BabyApp](https://user-images.githubusercontent.com/97469588/154854020-f65b3f43-b470-4c5d-88e5-e1bc56c1e78f.jpg)
+
+
+
+
 
 
 
