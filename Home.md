@@ -22,7 +22,7 @@ _BabyCareGuide can be used to,_
 * Get notifications in vaccination days
 
 
-_Features of the application_
+**_Features of the application_**
 
 <p align="center"><img width=25% src="https://user-images.githubusercontent.com/97469588/154854020-f65b3f43-b470-4c5d-88e5-e1bc56c1e78f.jpg"></p>
 
@@ -42,7 +42,7 @@ _**BMI**_<br> In the BMI option the user will be able calculate the BMI value of
 _**Settings**_<br> Setting section can be used to edit notification options in the application.
 
 
-_Flow of data through the system_
+**_Flow of data through the system_**
 
 When user enters details of baby using registration form, they go into a local database.
 By using that database, calculations and processes were done by according to required outputs.
