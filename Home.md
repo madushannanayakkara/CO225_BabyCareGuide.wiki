@@ -51,6 +51,11 @@ By using that database, calculations and processes were done by according to req
 ![image](https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png)
 
 
+> ### **_Flow of control through the system_**
+
+![image](https://user-images.githubusercontent.com/73567971/155489279-ccea8a5d-1dcb-45c9-8d8c-d88c3cc650ea.png)
+
+
 ## Technology stack
 
 - Java
