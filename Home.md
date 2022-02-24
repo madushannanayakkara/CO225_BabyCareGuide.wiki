@@ -3,7 +3,6 @@
 1. [What is BabyCareGuide?](#What-is-BabyCareGuide?)
 2. [The solution architecture of the app](#The-solution-architecture-of-the-app)
 3. [Technology stack](#Technology-stack)
-4. [Project plan](#Project-plan)
 
 
 ## What is BabyCareGuide?
@@ -72,9 +71,10 @@ By using that database, calculations and processes were done by according to req
 
 ## Technology stack
 
-- Java
-- Android studio
-- SQLite
-- Room
+Java           : Language used
+Android studio : Integrated development environment(IDE) for Android app development
+SQLite         : DBMS used
+Room           : Provides an abstraction layer over SQLite
+
 
 
