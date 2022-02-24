@@ -71,10 +71,10 @@ By using that database, calculations and processes were done by according to req
 
 ## Technology stack
 
-Java           : Language used
-Android studio : Integrated development environment(IDE) for Android app development
-SQLite         : DBMS used
-Room           : Provides an abstraction layer over SQLite
+Java           : Language used<br>
+Android studio : Integrated development environment(IDE) for Android app development<br>
+SQLite         : DBMS used<br>
+Room           : Provides an abstraction layer over SQLite<br>
 
 
 
