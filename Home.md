@@ -8,20 +8,45 @@
 ## What is BabyCareGuide?
 
 Keeping track about a babies' growth is a essential thing to do have a healthy grown baby and also, maintaining the vaccination process according to a given standard schedule will help to improve the immunity system of the baby. BabyCareGuide is application which is created to track and manage the development of babies from 0 to 5 Years. 
-This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress and this app provides a well managed vaccination schedule for your baby.
-      
-
-## The solution architecture of the app
+This application is extremely helpful to care about your baby, in order to keep track of the baby's daily progress and this app provides a well managed vaccination schedule for your baby.<br>
 
 _BabyCareGuide can be used to,_
 
 * View details about the baby
 * Check the BMI value of the baby
 * View the vaccination schedule
-* Get notifications in vaccination days
+* Get notifications in vaccination days<br>
+
+      
+
+## The solution architecture of the app
 
 
-**_Features of the application_**
+> ### **_High-level system organization_**
+
+<p align="center"><img width=25% src="https://user-images.githubusercontent.com/97469588/155584439-84d1330e-008a-483e-b2ae-267c9bb79478.png"></p>
+
+By using an architecture, we can increase the stability of the application and make it easier in testing. Also, it will set boundaries between components in the system, which would decide the components usage. Here, there are 3 layers, presentation layer, logical layer and storage layer.<br><br>
+Activities and all other components in the app are displayed in the presentation layer and data displayed in this UI layer will be changed when the user edit the details or when updates happen.<br><br>
+Logical layer contains all the logics that are required to execute the activities in the application. For example, registering a baby in the system when register button is clicked, navigating through the application when relevant buttons are clicked, sending notifications etc.<br><br>
+Storage layer consist of logics which are required to access data from the storage when relevant activities need them.<br><br>
+
+
+
+
+> ### **_Flow of data through the system_**
+
+When user enters details of baby using registration form, they go into a local database.
+By using that database, calculations and processes were done by according to required outputs.
+
+<p align="center"><img width=75% src="https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png"></p>
+
+
+> ### **_Flow of control through the system_**
+
+<p align="center"><img width=35% src="https://user-images.githubusercontent.com/73567971/155489279-ccea8a5d-1dcb-45c9-8d8c-d88c3cc650ea.png"></p>
+
+> ### **_Features of the application_**
 
 <p align="center"><img width=25% src="https://user-images.githubusercontent.com/97469588/154854020-f65b3f43-b470-4c5d-88e5-e1bc56c1e78f.jpg"></p>
 
@@ -54,25 +79,19 @@ _**Settings**_<br> Setting section can be used to edit notification options in t
 
 <p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155491697-5a84909a-4b38-4bd9-8e25-525480a9da86.png"></p>
 
+> ### **_Storage of data_**
 
+SQLite is the database system which is used to store all the information associated with the application and therefore, the database is a locally managed database.<br> 
 
-> ### **_Flow of data through the system_**
+In the database, different tables will be used to store the data about Babies, parents, babies’ vaccination process, Standard weight, height and vaccination details. Since there can be many babies in one application, different id s will be used to identify a baby.<br><br>
 
-When user enters details of baby using registration form, they go into a local database.
-By using that database, calculations and processes were done by according to required outputs.
-
-<p align="center"><img width=75% src="https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png"></p>
-
-
-> ### **_Flow of control through the system_**
-
-<p align="center"><img width=35% src="https://user-images.githubusercontent.com/73567971/155489279-ccea8a5d-1dcb-45c9-8d8c-d88c3cc650ea.png"></p>
 
 
 ## Technology stack
 
-Java           : Language used<br>
 Android studio : Integrated development environment(IDE) for Android app development<br>
+Java           : Language used<br>
+XML            : Used to create the UI<br>
 SQLite         : DBMS used<br>
 Room           : Provides an abstraction layer over SQLite<br>
 
