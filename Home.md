@@ -3,7 +3,7 @@
 1. [What is BabyCareGuide?](#What-is-BabyCareGuide?)
 2. [The solution architecture of the app](#The-solution-architecture-of-the-app)
 3. [Technology stack](#Technology-stack)
-
+4. [Considerations for extendibility](#Considerations-for-extendibility)
 
 ## What is BabyCareGuide?
 
@@ -39,12 +39,12 @@ Storage layer consist of logics which are required to access data from the stora
 When user enters details of baby using registration form, they go into a local database.
 By using that database, calculations and processes were done by according to required outputs.
 
-<p align="center"><img width=75% src="https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png"></p>
+<p align="center"><img width=55% src="https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png"></p>
 
 
 > ### **_Flow of control through the system_**
 
-<p align="center"><img width=35% src="https://user-images.githubusercontent.com/73567971/155489279-ccea8a5d-1dcb-45c9-8d8c-d88c3cc650ea.png"></p>
+<p align="center"><img width=45% src="https://user-images.githubusercontent.com/73567971/155489279-ccea8a5d-1dcb-45c9-8d8c-d88c3cc650ea.png"></p>
 
 > ### **_Features of the application_**
 
@@ -57,27 +57,27 @@ The details entered through the register form will be displayed in the Details s
 
 _**Name Panel**_<br> By using the bottom sheet which will be prompt by using the name panel, the user can select the relevant babies’ name to use the app customized to that baby. Also, a user can register a new baby to the system or remove an account of a baby in the system.
 
-<p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155490294-f3cf9d09-db28-49db-b005-c701567a4f02.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155490294-f3cf9d09-db28-49db-b005-c701567a4f02.png"></p>
 
 _**Details**_ <br> By using the details option the user can view the details of a baby who is already in the system and edit the account details.
 
-<p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155491023-3cb1bf77-3a14-43ae-8fd6-ee2a31cb3281.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491023-3cb1bf77-3a14-43ae-8fd6-ee2a31cb3281.png"></p>
 
 _**Vaccination**_<br> The vaccination option in the application will help the user to view the details about the standard vaccination process and also the user will get relevant notifications about the upcoming vaccination process.
 
-<p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155491587-8a8d6839-dcb8-4ec7-8583-e5e8fef53565.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491587-8a8d6839-dcb8-4ec7-8583-e5e8fef53565.png"></p>
 
 
 
 _**BMI**_<br> In the BMI option the user will be able calculate the BMI value of their child according to the current height and weight values entered. Also, the system will indicate the weight status category of the child according to the calculated BMI value.
 
-<p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155491455-12d574e2-d499-4f31-b629-623e4d2552b6.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491455-12d574e2-d499-4f31-b629-623e4d2552b6.png"></p>
 
 
 
 _**Settings**_<br> Setting section can be used to edit notification options in the application. Also used to set reminders for notifications.<br>
 
-<p align="center"><img width=15% src="https://user-images.githubusercontent.com/73567971/155491697-5a84909a-4b38-4bd9-8e25-525480a9da86.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491697-5a84909a-4b38-4bd9-8e25-525480a9da86.png"></p>
 
 > ### **_Storage of data_**
 
@@ -96,4 +96,10 @@ SQLite         : DBMS used<br>
 Room           : Provides an abstraction layer over SQLite<br>
 
 
+## Considerations for extendibility
 
+* Adding graphs which includes babies growth details
+* Send notifications as emails
+* Include details about babies responses over the time
+* Include details about the doctors and healthcare centers
+* Provide the emergency calling 
