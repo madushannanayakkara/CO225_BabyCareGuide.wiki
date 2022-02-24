@@ -48,7 +48,7 @@ _**Settings**_<br> Setting section can be used to edit notification options in t
 When user enters details of baby using registration form, they go into a local database.
 By using that database, calculations and processes were done by according to required outputs.
 
-![image](https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png)
+<p align="center"><img width=25% src="https://user-images.githubusercontent.com/73567971/155488282-0232de02-bd32-47bb-8112-21f5b0eebc58.png"></p>
 
 
 > ### **_Flow of control through the system_**
