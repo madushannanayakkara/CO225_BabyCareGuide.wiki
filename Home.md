@@ -59,25 +59,26 @@ _**Name Panel**_<br> By using the bottom sheet which will be prompt by using the
 
 <p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155490294-f3cf9d09-db28-49db-b005-c701567a4f02.png"></p>
 
+
 _**Details**_ <br> By using the details option the user can view the details of a baby who is already in the system and edit the account details.
 
-<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491023-3cb1bf77-3a14-43ae-8fd6-ee2a31cb3281.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73442097/155600350-2900f1d5-b8ed-491e-ae1d-fae5f8c34845.png"></p>
 
 _**Vaccination**_<br> The vaccination option in the application will help the user to view the details about the standard vaccination process and also the user will get relevant notifications about the upcoming vaccination process.
 
-<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491587-8a8d6839-dcb8-4ec7-8583-e5e8fef53565.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73442097/155600394-19f37747-224a-424a-ac93-a292ceae1198.png"></p>
 
 
 
 _**BMI**_<br> In the BMI option the user will be able calculate the BMI value of their child according to the current height and weight values entered. Also, the system will indicate the weight status category of the child according to the calculated BMI value.
 
-<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491455-12d574e2-d499-4f31-b629-623e4d2552b6.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73442097/155599356-7e768d23-28be-405d-90ff-b9a44e35793d.png"></p>
 
 
 
 _**Settings**_<br> Setting section can be used to edit notification options in the application. Also used to set reminders for notifications.<br>
 
-<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73567971/155491697-5a84909a-4b38-4bd9-8e25-525480a9da86.png"></p>
+<p align="center"><img width=20% src="https://user-images.githubusercontent.com/73442097/155599422-437b0e78-7709-4c26-b98e-9c0facd51ed6.png"></p>
 
 > ### **_Storage of data_**
 
