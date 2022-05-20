@@ -12,14 +12,18 @@ BabyCareGuide is a mobile app which used to keep track about a babies' growth is
 ###  App overview
 ### Features
 `Bottom navigation Bar`
-`Home View`
+`Register user`
+`Edit user details`
+`Add and edit guardians details`
+`Get vaccination date`
+`Calculate the BMI`
+`Get notifications on or before vaccination date`
 
 
 
 # How to ....
 ***
-
-###  How to register new user
+> ### **_How to register new user_**
 
 To use the app you need to register by giving the following details of the child.<br>
 * First name
@@ -32,21 +36,20 @@ To use the app you need to register by giving the following details of the child
 After registering a new child the registered child will be displayed in the bottom sheet which will prompt after clicking the name panel.
 
 
-###  How to go through already added users
+> ### **_How to go through already added users_**  
 You can customize the app to already added users by clicking the names in the bottom sheet.
 
-
-###  How to delete a user
+> ### **_How to delete a user_**
 You can delete the account by clicking and holding the account name in the bottom sheet.
 
-###  How to get the next vaccination date
+> ### **_How to get the next vaccination date_**
 To calculate the next vaccination date use the vaccination option. Select the vaccine which should be given to the child next and the vaccination date will be calculated.
 
-###  How to calculate the BMI
+> ### **_How to calculate the BMI_**
 You can get the BMI value of the child by using the BMI option. <br>
 Enter the current weight and height of the child and press the calculate button. <br>
 You'll be able to see the current BMI value of the child and whether it is in the standard range or not.
 
 
-_###  How to change notification time period_
+> ### **_How to change notification time period_**
 To change the time period of getting the notification use the Reminder time period panel and select the time period.
